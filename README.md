@@ -1,7 +1,7 @@
 # 🚀 Churn Intelligence Lab
 ### Predictive Customer Churn Classification Using Machine Learning
 
-<p align="center">
+<p align="">
   <strong>Transforming Customer Data into Intelligent Churn Predictions</strong>
 </p>
 
