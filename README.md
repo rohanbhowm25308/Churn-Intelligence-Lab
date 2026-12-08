@@ -2,7 +2,7 @@
 ### Predictive Customer Churn Classification Using Machine Learning
 
 <p align="center">
-  <strong>Turning Customer Data into Actionable Retention Insights</strong>
+  Turning Customer Data into Actionable Retention Insights</strong>
 </p>
 
 ##  About the Project
