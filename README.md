@@ -68,7 +68,8 @@ To transform customer data into meaningful predictions, identify customers at ri
 ## 👨‍💻 Author
 
 **Rohan Bhowmik**
-AI/ML & Full Stack Developer | Data Science Enthusiast | Machine Learning Explorer
+AI/ML | Full Stack Developer | Data Science 
+
 Passionate about building intelligent applications, developing machine learning solutions, and creating innovative AI-powered projects.
 
 - GitHub: [@rohanbhowm25308](https://github.com/rohanbhowm25308)
@@ -76,8 +77,6 @@ Passionate about building intelligent applications, developing machine learning 
 
 ---
 
-<p align="center">
-  ⭐ If you find this project interesting, consider giving it a star!
-  <br>
-  <strong>Built with Python, Machine Learning & Passion for Data Science.</strong>
-</p>
+⭐ If you find this project interesting, consider giving it a star!
+<br>
+<strong>Built with Python, Machine Learning & Passion for Data Science.</strong>
