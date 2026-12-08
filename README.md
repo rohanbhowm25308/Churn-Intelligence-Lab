@@ -212,18 +212,18 @@ Potential applications include:
 
 **Rohan Bhowmik**
 
-AI/ML & Full Stack Developer | Data Science 
+AI/ML | Full Stack Developer | Data Science 
 
 Passionate about building intelligent applications, developing machine learning solutions, and creating innovative AI-powered projects.
 
-- 🐙 **GitHub:** [rohanbhowm25308](https://github.com/rohanbhowm25308)
-- 💼 **LinkedIn:** [Rohan Bhowmik](https://www.linkedin.com/in/rohan-bhowmik-b014473a1/)
+-  **GitHub:** [rohanbhowm25308](https://github.com/rohanbhowm25308)
+-  **LinkedIn:** [Rohan Bhowmik](https://www.linkedin.com/in/rohan-bhowmik-b014473a1/)
 
 ## ⭐ Support
 
 If you find this project interesting or useful:
 
-- Give this repository a ⭐ Star.
+- Give this repository a Star.
 - Explore the Jupyter Notebook.
 - Share your feedback and suggestions.
 - Connect with me on LinkedIn.
