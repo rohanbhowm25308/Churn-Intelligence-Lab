@@ -69,6 +69,7 @@ To transform customer data into meaningful predictions, identify customers at ri
 
 **Rohan Bhowmik**
 AI/ML | Full Stack Developer | Data Science 
+
 Passionate about building intelligent applications, developing machine learning solutions, and creating innovative AI-powered projects.
 
 - GitHub: [@rohanbhowm25308](https://github.com/rohanbhowm25308)
